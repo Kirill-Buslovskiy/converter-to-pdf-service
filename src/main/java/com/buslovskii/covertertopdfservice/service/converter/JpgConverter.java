@@ -1,8 +1,6 @@
 package com.buslovskii.covertertopdfservice.service.converter;
 
-import com.buslovskii.dto.FileToConvertEvent;
 import com.buslovskii.dto.FileType;
-import lombok.extern.slf4j.Slf4j;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.pdmodel.PDPage;
 import org.apache.pdfbox.pdmodel.PDPageContentStream;
@@ -14,14 +12,13 @@ import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 
-@Slf4j
 @Component
 public class JpgConverter implements Converter {
 
     @Override
     public boolean supports(String fileType) {
 
-        return  fileType.equalsIgnoreCase(FileType.JPG.toString());
+        return fileType.equalsIgnoreCase(FileType.JPG.toString());
     }
 
     @Override
