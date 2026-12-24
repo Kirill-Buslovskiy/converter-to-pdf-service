@@ -1,4 +1,4 @@
-package com.buslovskii.dto;
+package com.buslovskii.covertertopdfservice.dto;
 
 import lombok.Getter;
 

@@ -14,7 +14,7 @@ import java.util.List;
 @AllArgsConstructor
 public class MinioFileService {
 
-    private MinioClient minioClient;
+    private final MinioClient minioClient;
 
     public List<String> listObjectNames(String bucketName) throws Exception {
         List<String> names = new ArrayList<>();

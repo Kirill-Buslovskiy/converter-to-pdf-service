@@ -7,9 +7,9 @@ import org.springframework.stereotype.Component;
 @Component
 @RequiredArgsConstructor
 public class FileEventProducer {
-    private final KafkaTemplate<String, String> kafkaTemplate;
+    private final KafkaTemplate<String, Object> kafkaTemplate;
 
-    public void send(String topic, String message) {
-        kafkaTemplate.send(topic, message);
+    public void send(String topic, Object event) {
+        kafkaTemplate.send(topic, event);
     }
 }

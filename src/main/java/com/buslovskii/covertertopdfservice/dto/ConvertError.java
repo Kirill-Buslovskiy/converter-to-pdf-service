@@ -1,11 +1,11 @@
-package com.buslovskii.dto;
+package com.buslovskii.covertertopdfservice.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
 
 @Data
 @AllArgsConstructor
-public class ConvertResult {
+public class ConvertError {
 
     private String pathToFile;
 

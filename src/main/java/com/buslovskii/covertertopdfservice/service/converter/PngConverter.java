@@ -1,6 +1,6 @@
 package com.buslovskii.covertertopdfservice.service.converter;
 
-import com.buslovskii.dto.FileType;
+import com.buslovskii.covertertopdfservice.dto.FileType;
 import org.apache.pdfbox.pdmodel.PDDocument;
 import org.apache.pdfbox.pdmodel.PDPage;
 import org.apache.pdfbox.pdmodel.PDPageContentStream;

@@ -1,6 +1,6 @@
 package com.buslovskii.covertertopdfservice.service.converter;
 
-import com.buslovskii.dto.FileType;
+import com.buslovskii.covertertopdfservice.dto.FileType;
 import org.apache.pdfbox.io.IOUtils;
 import org.apache.pdfbox.io.RandomAccessReadBuffer;
 import org.apache.pdfbox.multipdf.PDFMergerUtility;
